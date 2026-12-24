@@ -1,0 +1,9 @@
+data/
+work/
+outputs/
+models/
+*.pt
+*.pth
+*.model
+*.ckpt
+__pycache__/

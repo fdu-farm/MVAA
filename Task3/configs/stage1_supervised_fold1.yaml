@@ -1,0 +1,106 @@
+model:
+  name: facebook/sam3
+  checkpoint_path: sam3/sam3.pt
+  init_lora_weights: null
+  load_from_HF: false
+  cache_dir: null
+lora:
+  rank: 16
+  alpha: 32
+  dropout: 0.1
+  target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - out_proj
+  - qkv
+  - proj
+  - fc1
+  - fc2
+  - c_fc
+  - c_proj
+  - linear1
+  - linear2
+  apply_to_vision_encoder: true
+  apply_to_text_encoder: true
+  apply_to_geometry_encoder: true
+  apply_to_detr_encoder: true
+  apply_to_detr_decoder: true
+  apply_to_mask_decoder: true
+training:
+  data_dir: data/mvaa_task3_512_supervised_5fold_aligned_selftrain_splits/fold1
+  batch_size: 4
+  num_workers: 2
+  learning_rate: 0.0002
+  weight_decay: 0.01
+  adam_beta1: 0.9
+  adam_beta2: 0.999
+  adam_epsilon: 1e-8
+  max_grad_norm: 1.0
+  num_epochs: 100
+  warmup_steps: 200
+  lr_scheduler: cosine
+  augmentation:
+    enabled: true
+    hflip_prob: 0.5
+    vflip_prob: 0.5
+    rotation_prob: 0.5
+    rotation_degrees: 10
+    brightness_prob: 0.5
+    brightness: 0.1
+    contrast_prob: 0.5
+    contrast: 0.1
+  ema:
+    enabled: true
+    alpha: 0.99
+  logging_steps: 10
+  eval_steps: 100
+  save_steps: 100
+  save_total_limit: 5
+  mixed_precision: bf16
+  seed: 42
+  deterministic:
+    enabled: true
+    use_deterministic_algorithms: true
+    warn_only: false
+    cudnn_benchmark: false
+    cudnn_deterministic: true
+    allow_tf32: false
+    cublas_workspace_config: :4096:8
+  gradient_accumulation_steps: 8
+  pseudo_loss_weight: 1.0
+  source_balanced_batch:
+    enabled: false
+    labeled_per_batch: 2
+    pseudo_per_batch: 2
+    epoch_mode: dataset
+    epoch_batches: null
+output:
+  output_dir: outputs/supervised/mvaa_task3_512_5fold_aligned_selftrain_splits/fold1/rank16_lr_2e-4
+  logging_dir: logs
+  save_lora_only: true
+  push_to_hub: false
+  hub_model_id: null
+evaluation:
+  metric: iou
+  selection_metric: val_loss
+  save_predictions: false
+  compute_metrics_during_training: true
+  hard_dice:
+    enabled: true
+    select: union
+    score_threshold: 0.3
+    mask_threshold: 0.4
+    nms_iou: 0.5
+    max_masks: 100
+    tta: none
+    resolution: 1008
+    prompt: null
+    include_empty_gt: false
+    batch_size: null
+    num_workers: 2
+    interval: 1
+hardware:
+  device: cuda
+  dataloader_pin_memory: true
+  use_compile: false

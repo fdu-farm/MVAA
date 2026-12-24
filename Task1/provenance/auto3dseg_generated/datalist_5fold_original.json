@@ -1,0 +1,3765 @@
+{
+  "name": "MVAA T1CT geometry-filtered online FixMatch CutMix unlabeled 5fold",
+  "description": "Labeled 5-fold split is preserved. Unlabeled cases are the 906 images that pass geometry_filter.csv using the Chinese report rule: each shape, spacing, and physical-size feature must lie within Q1-3*IQR and Q3+3*IQR bounds, with bounds covering labeled min/max. No offline pseudo labels are used by online FixMatch; fold=-1 items only provide images.",
+  "training": [
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0001.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0001-seg.nii.gz",
+      "fold": 0
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0002.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0002-seg.nii.gz",
+      "fold": 1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0003.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0003-seg.nii.gz",
+      "fold": 2
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0004.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0004-seg.nii.gz",
+      "fold": 3
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0005.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0005-seg.nii.gz",
+      "fold": 4
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0006.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0006-seg.nii.gz",
+      "fold": 0
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0007.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0007-seg.nii.gz",
+      "fold": 1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0008.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0008-seg.nii.gz",
+      "fold": 2
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0009.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0009-seg.nii.gz",
+      "fold": 3
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0011.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0011-seg.nii.gz",
+      "fold": 4
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0012.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0012-seg.nii.gz",
+      "fold": 0
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0014.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0014-seg.nii.gz",
+      "fold": 1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0015.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0015-seg.nii.gz",
+      "fold": 2
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0016.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0016-seg.nii.gz",
+      "fold": 3
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0018.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0018-seg.nii.gz",
+      "fold": 4
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0019.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0019-seg.nii.gz",
+      "fold": 0
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0021.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0021-seg.nii.gz",
+      "fold": 1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0022.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0022-seg.nii.gz",
+      "fold": 2
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0023.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0023-seg.nii.gz",
+      "fold": 3
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0024.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0024-seg.nii.gz",
+      "fold": 4
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0025.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0025-seg.nii.gz",
+      "fold": 0
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0026.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0026-seg.nii.gz",
+      "fold": 1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/images/0010.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/labels/0010-seg.nii.gz",
+      "fold": 2
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/images/0013.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/labels/0013-seg.nii.gz",
+      "fold": 3
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/images/0017.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/labels/0017-seg.nii.gz",
+      "fold": 4
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/images/0020.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/labels/0020-seg.nii.gz",
+      "fold": 0
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/images/0027.nii.gz",
+      "label": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/labels/0027-seg.nii.gz",
+      "fold": 1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0001.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0002.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0003.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0004.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0005.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0006.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0009.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0010.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0011.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0012.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0013.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0014.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0015.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0016.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0017.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0018.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0019.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0020.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0021.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0022.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0023.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0024.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0025.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0026.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0027.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0028.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0029.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0030.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0031.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0032.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0033.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0035.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0036.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0037.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0038.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0039.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0041.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0042.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0043.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0044.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0045.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0046.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0047.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0048.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0049.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0050.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0051.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0052.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0053.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0054.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0055.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0057.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0058.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0059.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0060.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0061.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0062.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0063.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0065.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0066.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0067.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0068.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0069.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0070.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0071.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0072.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0073.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0075.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0076.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0078.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0079.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0080.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0081.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0082.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0084.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0085.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0086.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0087.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0088.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0089.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0090.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0092.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0093.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0094.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0095.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0098.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0100.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0101.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0102.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0103.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0104.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0105.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0107.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0108.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0109.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0110.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0111.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0112.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0113.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0114.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0115.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0117.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0118.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0119.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0120.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0121.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0122.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0123.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0124.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0125.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0126.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0127.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0128.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0129.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0130.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0131.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0132.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0133.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0134.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0135.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0136.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0137.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0138.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0139.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0140.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0141.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0143.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0144.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0145.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0146.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0147.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0148.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0149.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0150.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0154.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0155.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0156.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0157.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0158.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0159.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0160.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0161.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0162.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0163.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0164.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0165.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0166.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0167.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0168.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0171.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0173.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0174.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0175.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0176.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0177.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0178.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0179.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0180.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0181.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0182.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0183.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0184.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0185.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0186.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0187.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0188.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0189.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0190.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0191.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0192.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0193.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0194.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0195.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0196.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0198.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0199.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0200.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0201.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0202.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0203.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0204.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0205.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0206.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0207.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0208.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0209.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0210.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0211.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0212.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0213.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0214.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0215.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0216.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0217.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0218.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0219.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0220.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0221.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0222.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0223.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0224.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0227.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0228.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0229.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0230.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0231.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0232.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0233.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0236.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0237.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0238.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0239.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0240.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0242.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0244.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0245.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0246.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0247.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0249.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0250.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0251.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0252.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0253.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0254.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0255.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0256.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0257.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0258.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0260.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0261.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0262.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0264.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0265.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0267.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0269.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0270.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0271.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0272.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0275.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0277.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0278.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0280.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0281.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0282.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0283.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0284.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0285.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0286.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0287.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0288.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0289.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0290.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0291.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0292.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0294.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0296.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0297.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0298.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0299.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0300.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0301.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0303.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0304.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0306.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0307.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0310.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0311.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0312.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0313.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0314.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0315.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0316.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0317.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0319.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0320.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0321.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0322.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0323.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0324.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0325.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0326.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0327.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0329.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0330.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0331.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0332.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0333.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0334.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0335.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0336.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0338.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0339.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0340.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0341.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0342.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0344.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0346.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0347.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0348.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0349.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0351.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0352.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0353.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0354.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0355.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0356.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0357.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0359.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0360.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0361.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0363.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0364.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0365.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0366.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0367.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0368.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0369.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0370.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0371.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0372.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0373.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0374.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0375.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0376.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0377.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0378.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0379.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0380.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0381.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0382.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0383.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0384.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0385.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0386.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0387.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0388.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0389.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0390.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0391.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0392.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0393.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0394.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0395.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0396.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0397.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0398.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0400.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0401.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0402.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0403.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0405.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0406.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0407.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0408.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0409.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0410.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0411.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0412.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0413.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0414.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0415.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0416.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0417.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0418.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0419.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0420.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0422.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0423.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0424.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0425.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0426.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0427.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0428.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0429.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0430.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0431.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0432.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0434.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0435.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0436.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0437.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0438.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0439.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0440.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0441.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0442.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0443.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0445.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0446.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0447.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0448.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0449.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0450.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0451.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0452.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0453.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0454.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0455.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0457.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0459.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0460.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0461.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0462.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0463.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0464.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0465.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0466.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0467.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0468.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0469.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0470.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0472.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0473.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0474.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0475.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0477.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0478.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0479.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0480.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0482.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0483.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0484.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0485.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0486.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0487.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0489.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0490.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0491.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0492.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0493.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0494.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0496.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0497.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0498.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0499.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0500.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0501.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0503.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0504.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0505.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0506.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0507.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0508.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0509.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0510.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0511.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0512.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0513.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0514.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0515.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0516.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0517.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0518.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0519.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0520.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0521.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0522.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0523.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0524.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0525.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0526.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0527.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0528.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0529.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0531.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0532.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0533.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0534.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0535.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0536.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0537.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0539.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0540.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0542.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0544.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0545.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0546.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0547.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0548.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0552.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0553.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0554.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0555.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0556.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0557.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0558.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0560.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0561.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0562.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0563.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0564.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0565.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0566.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0567.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0569.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0570.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0571.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0572.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0573.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0574.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0575.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0576.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0577.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0579.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0580.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0582.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0583.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0584.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0585.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0588.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0589.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0590.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0591.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0592.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0593.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0594.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0595.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0596.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0597.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0598.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0599.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0600.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0601.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0602.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0603.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0604.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0606.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0607.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0608.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0609.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0610.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0611.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0612.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0613.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0614.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0616.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0617.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0618.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0619.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0620.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0622.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0623.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0624.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0625.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0627.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0628.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0629.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0630.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0631.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0633.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0634.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0636.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0637.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0638.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0639.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0640.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0641.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0642.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0643.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0644.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0645.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0646.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0647.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0648.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0649.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0651.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0652.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0653.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0654.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0655.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0656.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0657.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0658.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0659.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0660.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0661.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0662.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0663.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0664.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0665.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0666.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0667.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0668.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0669.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0671.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0672.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0673.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0674.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0675.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0676.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0677.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0678.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0679.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0680.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0681.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0683.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0684.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0685.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0686.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0687.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0688.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0689.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0690.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0691.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0692.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0693.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0694.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0696.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0698.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0699.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0700.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0701.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0702.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0704.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0705.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0706.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0707.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0708.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0710.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0711.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0712.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0713.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0714.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0715.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0716.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0717.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0718.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0719.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0720.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0721.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0722.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0723.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0724.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0725.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0726.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0727.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0728.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0729.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0730.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0731.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0732.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0733.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0734.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0735.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0736.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0737.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0738.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0739.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0741.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0742.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0743.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0744.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0745.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0746.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0747.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0748.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0749.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0750.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0751.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0752.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0754.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0755.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0756.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0757.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0758.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0761.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0762.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0763.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0764.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0766.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0767.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0768.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0769.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0770.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0773.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0775.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0776.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0778.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0779.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0780.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0781.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0782.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0783.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0784.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0785.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0786.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0787.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0788.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0789.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0790.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0791.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0792.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0793.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0794.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0795.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0797.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0798.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0799.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0800.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0801.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0802.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0803.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0804.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0805.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0807.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0808.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0810.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0811.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0813.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0815.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0816.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0817.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0818.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0819.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0821.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0822.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0823.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0824.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0826.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0828.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0829.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0830.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0831.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0832.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0833.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0834.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0835.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0836.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0837.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0838.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0839.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0840.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0841.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0842.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0843.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0845.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0846.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0847.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0848.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0849.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0850.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0851.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0852.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0853.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0854.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0855.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0856.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0857.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0858.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0859.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0860.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0861.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0862.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0863.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0864.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0865.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0866.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0868.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0869.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0870.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0871.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0873.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0875.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0876.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0877.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0878.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0880.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0881.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0883.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0884.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0885.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0886.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0887.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0890.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0891.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0892.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0893.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0896.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0897.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0898.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0899.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0900.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0902.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0903.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0904.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0906.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0907.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0908.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0909.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0910.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0911.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0913.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0914.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0915.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0916.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0917.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0918.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0919.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0920.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0921.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0924.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0925.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0926.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0927.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0928.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0929.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0930.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0931.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0932.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0933.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0935.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0937.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0938.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0939.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0940.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0941.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0942.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0943.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0944.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0945.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0946.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0947.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0948.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0949.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0950.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0951.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0952.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0953.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0954.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0955.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0956.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0957.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0958.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0959.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0961.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0962.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0963.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0964.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0965.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0966.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0967.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0968.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0969.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0970.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0971.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0972.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0974.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0975.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0976.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0978.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0979.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0980.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0981.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0982.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0983.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0984.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0985.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0986.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0987.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0988.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0989.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0990.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0991.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0992.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0993.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0994.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0995.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0996.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0997.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0998.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/0999.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1001.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1002.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1003.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1004.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1005.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1006.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1007.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1008.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1009.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1010.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1011.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1012.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1013.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1015.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1017.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1018.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1019.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1020.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1021.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1022.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1023.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1024.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1025.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1026.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1027.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1028.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1029.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1030.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1031.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1032.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1033.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1034.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1036.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1037.nii.gz",
+      "fold": -1
+    },
+    {
+      "image": "/mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/pseudo/unlabeled_sanitized_for_auto3dseg/1039.nii.gz",
+      "fold": -1
+    }
+  ]
+}

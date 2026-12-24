@@ -1,0 +1,2035 @@
+stats_summary:
+  image_stats:
+    shape:
+      max: [192, 170, 118]
+      mean: [163.33333333333334, 142.5185185185185, 103.18518518518519]
+      median: [163.0, 142.0, 103.0]
+      min: [133, 118, 87]
+      stdev: [12.513696200267631, 11.656727100438676, 6.928401221365933]
+      percentile:
+      - [134, 118, 87]
+      - [149, 130, 94]
+      - [177, 156, 110]
+      - [190, 168, 117]
+      percentile_00_5: [134, 118, 87]
+      percentile_10_0: [149, 130, 94]
+      percentile_90_0: [177, 156, 110]
+      percentile_99_5: [190, 168, 117]
+    channels:
+      max: 1
+      mean: 1.0
+      median: 1.0
+      min: 1
+      stdev: 0.0
+      percentile: [1, 1, 1, 1]
+      percentile_00_5: 1
+      percentile_10_0: 1
+      percentile_90_0: 1
+      percentile_99_5: 1
+    cropped_shape:
+      max: [192, 170, 118]
+      mean: [163.33333333333334, 142.5185185185185, 103.18518518518519]
+      median: [163.0, 142.0, 103.0]
+      min: [133, 118, 87]
+      stdev: [12.513696200267631, 11.656727100438676, 6.928401221365933]
+      percentile:
+      - [134, 118, 87]
+      - [149, 130, 94]
+      - [177, 156, 110]
+      - [190, 168, 117]
+      percentile_00_5: [134, 118, 87]
+      percentile_10_0: [149, 130, 94]
+      percentile_90_0: [177, 156, 110]
+      percentile_99_5: [190, 168, 117]
+    spacing:
+      max: [0.5058590173721313, 0.5058590173721313, 0.625]
+      mean: [0.3559027645323012, 0.3559027645323012, 0.5092592592592593]
+      median: [0.357421875, 0.357421875, 0.5]
+      min: [0.318359375, 0.318359375, 0.5]
+      stdev: [0.04020085829125018, 0.04020085829125018, 0.03273642505493276]
+      percentile:
+      - [0.318359375, 0.318359375, 0.5]
+      - [0.318359375, 0.318359375, 0.5]
+      - [0.38046875, 0.38046875, 0.5]
+      - [0.4969723451137543, 0.4969723451137543, 0.625]
+      percentile_00_5: [0.318359375, 0.318359375, 0.5]
+      percentile_10_0: [0.318359375, 0.318359375, 0.5]
+      percentile_90_0: [0.38046875, 0.38046875, 0.5]
+      percentile_99_5: [0.4969723451137543, 0.4969723451137543, 0.625]
+    sizemm:
+      max: [67.27924931049347, 59.6913640499115, 59.0]
+      mean: [57.76620194205531, 50.411963136107836, 52.407407407407405]
+      median: [57.3984375, 50.25, 52.5]
+      min: [49.345703125, 42.66015625, 47.0]
+      stdev: [3.9993599343784174, 3.836378547356591, 2.817273231983158]
+      percentile:
+      - [49.80146484375, 42.825703125, 47.0]
+      - [53.9140625, 46.176171875, 49.1]
+      - [63.5203125, 55.220312500000006, 55.25]
+      - [67.17794690012931, 59.412326567173004, 58.805]
+      percentile_00_5: [49.80146484375, 42.825703125, 47.0]
+      percentile_10_0: [53.9140625, 46.176171875, 49.1]
+      percentile_90_0: [63.5203125, 55.220312500000006, 55.25]
+      percentile_99_5: [67.17794690012931, 59.412326567173004, 58.805]
+    intensity: {max: 1573.0, mean: 270.60860527886285, median: 390.962962962963, min: -1024.0,
+      stdev: 271.4642136185258, percentile_00_5: -755.3703703703703, percentile_10_0: -46.7037037037037,
+      percentile_90_0: 518.5555555555555, percentile_99_5: 585.1851851851852}
+  image_foreground_stats:
+    intensity: {max: 1199.0, mean: 253.50487207483363, median: 281.18518518518516,
+      min: -314.0, stdev: 135.16991000705295, percentile_00_5: -90.22111172146268,
+      percentile_10_0: 48.888888888888886, percentile_90_0: 407.6296296296296, percentile_99_5: 496.41474971064815}
+  label_stats:
+    labels: [0, 1]
+    image_intensity: {max: 1199.0, mean: 253.50487207483363, median: 281.18518518518516,
+      min: -314.0, stdev: 135.16991000705295, percentile_00_5: -90.22111172146268,
+      percentile_10_0: 48.888888888888886, percentile_90_0: 407.6296296296296, percentile_99_5: 496.41474971064815}
+    label:
+    - foreground_percentage:
+        max: 0.9880685210227966
+        mean: 0.9810167153676351
+        median: 0.9817721843719482
+        min: 0.9723959565162659
+        stdev: 0.003813942599347258
+        percentile: [0.9724242854118347, 0.9755629897117615, 0.9854318857192993, 0.9878810745477676]
+        percentile_00_5: 0.9724242854118347
+        percentile_10_0: 0.9755629897117615
+        percentile_90_0: 0.9854318857192993
+        percentile_99_5: 0.9878810745477676
+      image_intensity: {max: 1573.0, mean: 270.98848809136285, median: 394.4074074074074,
+        min: -1024.0, stdev: 273.29688517252606, percentile_00_5: -757.5925925925926,
+        percentile_10_0: -48.333333333333336, percentile_90_0: 519.1851851851852,
+        percentile_99_5: 585.6296296296297}
+    - foreground_percentage:
+        max: 0.027604013681411743
+        mean: 0.0189832859431152
+        median: 0.01822778582572937
+        min: 0.011931494809687138
+        stdev: 0.0038139388862763503
+        percentile: [0.012118937773630023, 0.014568125270307064, 0.024437021091580392,
+          0.027575687691569328]
+        percentile_00_5: 0.012118937773630023
+        percentile_10_0: 0.014568125270307064
+        percentile_90_0: 0.024437021091580392
+        percentile_99_5: 0.027575687691569328
+      image_intensity: {max: 1199.0, mean: 253.50487207483363, median: 281.18518518518516,
+        min: -314.0, stdev: 135.16991000705295, percentile_00_5: -90.22111172146268,
+        percentile_10_0: 48.888888888888886, percentile_90_0: 407.6296296296296, percentile_99_5: 496.41474971064815}
+  n_cases: 27
+stats_by_cases:
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0001.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0001-seg.nii.gz
+  image_stats:
+    shape:
+    - [133, 118, 87]
+    channels: 1
+    cropped_shape:
+    - [133, 118, 87]
+    spacing: [0.5058590173721313, 0.5058590173721313, 0.625]
+    sizemm: [67.27924931049347, 59.6913640499115, 54.375]
+    intensity:
+    - max: 692.0
+      mean: 206.56399536132812
+      median: 222.0
+      min: -984.0
+      stdev: 294.2801818847656
+      percentile: [-845.0, -72.0, 480.0, 543.0]
+      percentile_00_5: -845.0
+      percentile_10_0: -72.0
+      percentile_90_0: 480.0
+      percentile_99_5: 543.0
+  image_foreground_stats:
+    intensity:
+    - max: 496.0
+      mean: 193.44178771972656
+      median: 204.0
+      min: -150.0
+      stdev: 93.5726318359375
+      percentile: [-59.0, 60.0, 307.0, 393.5498046875]
+      percentile_00_5: -59.0
+      percentile_10_0: 60.0
+      percentile_90_0: 307.0
+      percentile_99_5: 393.5498046875
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 496.0
+      mean: 193.44178771972656
+      median: 204.0
+      min: -150.0
+      stdev: 93.5726318359375
+      percentile: [-59.0, 60.0, 307.0, 393.5498046875]
+      percentile_00_5: -59.0
+      percentile_10_0: 60.0
+      percentile_90_0: 307.0
+      percentile_99_5: 393.5498046875
+    label:
+    - image_intensity:
+      - max: 692.0
+        mean: 206.72247314453125
+        median: 223.0
+        min: -984.0
+        stdev: 295.8695068359375
+        percentile: [-845.0, -74.0, 480.0, 543.0]
+        percentile_00_5: -845.0
+        percentile_10_0: -74.0
+        percentile_90_0: 480.0
+        percentile_99_5: 543.0
+      foreground_percentage: 0.9880685210227966
+    - image_intensity:
+      - max: 496.0
+        mean: 193.44178771972656
+        median: 204.0
+        min: -150.0
+        stdev: 93.5726318359375
+        percentile: [-59.0, 60.0, 307.0, 393.5498046875]
+        percentile_00_5: -59.0
+        percentile_10_0: 60.0
+        percentile_90_0: 307.0
+        percentile_99_5: 393.5498046875
+      foreground_percentage: 0.011931494809687138
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0002.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0002-seg.nii.gz
+  image_stats:
+    shape:
+    - [183, 138, 110]
+    channels: 1
+    cropped_shape:
+    - [183, 138, 110]
+    spacing: [0.318359375, 0.318359375, 0.5]
+    sizemm: [58.259765625, 43.93359375, 55.0]
+    intensity:
+    - max: 481.0
+      mean: 188.86378479003906
+      median: 269.0
+      min: -1024.0
+      stdev: 210.018798828125
+      percentile: [-773.0, -28.0, 349.0, 397.0]
+      percentile_00_5: -773.0
+      percentile_10_0: -28.0
+      percentile_90_0: 349.0
+      percentile_99_5: 397.0
+  image_foreground_stats:
+    intensity:
+    - max: 400.0
+      mean: 185.93226623535156
+      median: 210.0
+      min: -148.0
+      stdev: 100.55586242675781
+      percentile: [-83.0, 31.0, 297.0, 350.0]
+      percentile_00_5: -83.0
+      percentile_10_0: 31.0
+      percentile_90_0: 297.0
+      percentile_99_5: 350.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 400.0
+      mean: 185.93226623535156
+      median: 210.0
+      min: -148.0
+      stdev: 100.55586242675781
+      percentile: [-83.0, 31.0, 297.0, 350.0]
+      percentile_00_5: -83.0
+      percentile_10_0: 31.0
+      percentile_90_0: 297.0
+      percentile_99_5: 350.0
+    label:
+    - image_intensity:
+      - max: 481.0
+        mean: 188.94635009765625
+        median: 271.0
+        min: -1024.0
+        stdev: 212.28494262695312
+        percentile: [-774.0, -30.0, 349.0, 397.0]
+        percentile_00_5: -774.0
+        percentile_10_0: -30.0
+        percentile_90_0: 349.0
+        percentile_99_5: 397.0
+      foreground_percentage: 0.9726138710975647
+    - image_intensity:
+      - max: 400.0
+        mean: 185.93226623535156
+        median: 210.0
+        min: -148.0
+        stdev: 100.55586242675781
+        percentile: [-83.0, 31.0, 297.0, 350.0]
+        percentile_00_5: -83.0
+        percentile_10_0: 31.0
+        percentile_90_0: 297.0
+        percentile_99_5: 350.0
+      foreground_percentage: 0.027386121451854706
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0003.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0003-seg.nii.gz
+  image_stats:
+    shape:
+    - [155, 142, 101]
+    channels: 1
+    cropped_shape:
+    - [155, 142, 101]
+    spacing: [0.318359375, 0.318359375, 0.5]
+    sizemm: [49.345703125, 45.20703125, 50.5]
+    intensity:
+    - max: 561.0
+      mean: 188.01148986816406
+      median: 268.0
+      min: -948.0
+      stdev: 195.66671752929688
+      percentile: [-662.0, -86.0, 393.0, 491.0]
+      percentile_00_5: -662.0
+      percentile_10_0: -86.0
+      percentile_90_0: 393.0
+      percentile_99_5: 491.0
+  image_foreground_stats:
+    intensity:
+    - max: 405.0
+      mean: 196.09393310546875
+      median: 219.0
+      min: -214.0
+      stdev: 103.08458709716797
+      percentile: [-150.38999938964844, 46.0, 305.0, 355.0]
+      percentile_00_5: -150.38999938964844
+      percentile_10_0: 46.0
+      percentile_90_0: 305.0
+      percentile_99_5: 355.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 405.0
+      mean: 196.09393310546875
+      median: 219.0
+      min: -214.0
+      stdev: 103.08458709716797
+      percentile: [-150.38999938964844, 46.0, 305.0, 355.0]
+      percentile_00_5: -150.38999938964844
+      percentile_10_0: 46.0
+      percentile_90_0: 305.0
+      percentile_99_5: 355.0
+    label:
+    - image_intensity:
+      - max: 561.0
+        mean: 187.8516082763672
+        median: 270.0
+        min: -948.0
+        stdev: 197.05661010742188
+        percentile: [-675.0, -87.0, 395.0, 492.0]
+        percentile_00_5: -675.0
+        percentile_10_0: -87.0
+        percentile_90_0: 395.0
+        percentile_99_5: 492.0
+      foreground_percentage: 0.9806015491485596
+    - image_intensity:
+      - max: 405.0
+        mean: 196.09393310546875
+        median: 219.0
+        min: -214.0
+        stdev: 103.08458709716797
+        percentile: [-150.38999938964844, 46.0, 305.0, 355.0]
+        percentile_00_5: -150.38999938964844
+        percentile_10_0: 46.0
+        percentile_90_0: 305.0
+        percentile_99_5: 355.0
+      foreground_percentage: 0.01939847320318222
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0004.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0004-seg.nii.gz
+  image_stats:
+    shape:
+    - [179, 170, 103]
+    channels: 1
+    cropped_shape:
+    - [179, 170, 103]
+    spacing: [0.318359375, 0.318359375, 0.5]
+    sizemm: [56.986328125, 54.12109375, 51.5]
+    intensity:
+    - max: 678.0
+      mean: 236.53221130371094
+      median: 291.0
+      min: -879.0
+      stdev: 215.22706604003906
+      percentile: [-704.0, -2.0, 453.0, 500.0]
+      percentile_00_5: -704.0
+      percentile_10_0: -2.0
+      percentile_90_0: 453.0
+      percentile_99_5: 500.0
+  image_foreground_stats:
+    intensity:
+    - max: 490.0
+      mean: 251.95733642578125
+      median: 289.0
+      min: -134.0
+      stdev: 122.01704406738281
+      percentile: [-58.0, 51.0, 379.0, 440.0]
+      percentile_00_5: -58.0
+      percentile_10_0: 51.0
+      percentile_90_0: 379.0
+      percentile_99_5: 440.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 490.0
+      mean: 251.95733642578125
+      median: 289.0
+      min: -134.0
+      stdev: 122.01704406738281
+      percentile: [-58.0, 51.0, 379.0, 440.0]
+      percentile_00_5: -58.0
+      percentile_10_0: 51.0
+      percentile_90_0: 379.0
+      percentile_99_5: 440.0
+    label:
+    - image_intensity:
+      - max: 678.0
+        mean: 236.32315063476562
+        median: 291.0
+        min: -879.0
+        stdev: 216.2070770263672
+        percentile: [-705.0, -3.0, 453.0, 501.0]
+        percentile_00_5: -705.0
+        percentile_10_0: -3.0
+        percentile_90_0: 453.0
+        percentile_99_5: 501.0
+      foreground_percentage: 0.9866266250610352
+    - image_intensity:
+      - max: 490.0
+        mean: 251.95733642578125
+        median: 289.0
+        min: -134.0
+        stdev: 122.01704406738281
+        percentile: [-58.0, 51.0, 379.0, 440.0]
+        percentile_00_5: -58.0
+        percentile_10_0: 51.0
+        percentile_90_0: 379.0
+        percentile_99_5: 440.0
+      foreground_percentage: 0.013373363763093948
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0005.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0005-seg.nii.gz
+  image_stats:
+    shape:
+    - [142, 130, 115]
+    channels: 1
+    cropped_shape:
+    - [142, 130, 115]
+    spacing: [0.388671875, 0.388671875, 0.5]
+    sizemm: [55.19140625, 50.52734375, 57.5]
+    intensity:
+    - max: 593.0
+      mean: 230.24606323242188
+      median: 381.0
+      min: -1014.0
+      stdev: 266.766357421875
+      percentile: [-816.0, -80.0, 464.0, 512.0]
+      percentile_00_5: -816.0
+      percentile_10_0: -80.0
+      percentile_90_0: 464.0
+      percentile_99_5: 512.0
+  image_foreground_stats:
+    intensity:
+    - max: 509.0
+      mean: 187.35939025878906
+      median: 201.0
+      min: -200.0
+      stdev: 116.13743591308594
+      percentile: [-100.0, 23.0, 329.0, 410.0]
+      percentile_00_5: -100.0
+      percentile_10_0: 23.0
+      percentile_90_0: 329.0
+      percentile_99_5: 410.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 509.0
+      mean: 187.35939025878906
+      median: 201.0
+      min: -200.0
+      stdev: 116.13743591308594
+      percentile: [-100.0, 23.0, 329.0, 410.0]
+      percentile_00_5: -100.0
+      percentile_10_0: 23.0
+      percentile_90_0: 329.0
+      percentile_99_5: 410.0
+    label:
+    - image_intensity:
+      - max: 593.0
+        mean: 231.083740234375
+        median: 385.0
+        min: -1014.0
+        stdev: 268.8014221191406
+        percentile: [-816.0, -82.0, 464.0, 513.0]
+        percentile_00_5: -816.0
+        percentile_10_0: -82.0
+        percentile_90_0: 464.0
+        percentile_99_5: 513.0
+      foreground_percentage: 0.9808422327041626
+    - image_intensity:
+      - max: 509.0
+        mean: 187.35939025878906
+        median: 201.0
+        min: -200.0
+        stdev: 116.13743591308594
+        percentile: [-100.0, 23.0, 329.0, 410.0]
+        percentile_00_5: -100.0
+        percentile_10_0: 23.0
+        percentile_90_0: 329.0
+        percentile_99_5: 410.0
+      foreground_percentage: 0.019157756119966507
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0006.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0006-seg.nii.gz
+  image_stats:
+    shape:
+    - [172, 142, 107]
+    channels: 1
+    cropped_shape:
+    - [172, 142, 107]
+    spacing: [0.365234375, 0.365234375, 0.5]
+    sizemm: [62.8203125, 51.86328125, 53.5]
+    intensity:
+    - max: 585.0
+      mean: 242.12808227539062
+      median: 352.0
+      min: -865.0
+      stdev: 221.61083984375
+      percentile: [-690.0, -23.0, 435.0, 491.0]
+      percentile_00_5: -690.0
+      percentile_10_0: -23.0
+      percentile_90_0: 435.0
+      percentile_99_5: 491.0
+  image_foreground_stats:
+    intensity:
+    - max: 484.0
+      mean: 209.77163696289062
+      median: 236.0
+      min: -170.0
+      stdev: 114.73664093017578
+      percentile: [-100.0, 41.0, 337.0, 411.0]
+      percentile_00_5: -100.0
+      percentile_10_0: 41.0
+      percentile_90_0: 337.0
+      percentile_99_5: 411.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 484.0
+      mean: 209.77163696289062
+      median: 236.0
+      min: -170.0
+      stdev: 114.73664093017578
+      percentile: [-100.0, 41.0, 337.0, 411.0]
+      percentile_00_5: -100.0
+      percentile_10_0: 41.0
+      percentile_90_0: 337.0
+      percentile_99_5: 411.0
+    label:
+    - image_intensity:
+      - max: 585.0
+        mean: 242.69772338867188
+        median: 354.0
+        min: -865.0
+        stdev: 222.9921112060547
+        percentile: [-691.0, -24.0, 435.0, 491.0]
+        percentile_00_5: -691.0
+        percentile_10_0: -24.0
+        percentile_90_0: 435.0
+        percentile_99_5: 491.0
+      foreground_percentage: 0.9826989769935608
+    - image_intensity:
+      - max: 484.0
+        mean: 209.77163696289062
+        median: 236.0
+        min: -170.0
+        stdev: 114.73664093017578
+        percentile: [-100.0, 41.0, 337.0, 411.0]
+        percentile_00_5: -100.0
+        percentile_10_0: 41.0
+        percentile_90_0: 337.0
+        percentile_99_5: 411.0
+      foreground_percentage: 0.017301045358181
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0007.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0007-seg.nii.gz
+  image_stats:
+    shape:
+    - [158, 139, 105]
+    channels: 1
+    cropped_shape:
+    - [158, 139, 105]
+    spacing: [0.36328125, 0.36328125, 0.5]
+    sizemm: [57.3984375, 50.49609375, 52.5]
+    intensity:
+    - max: 565.0
+      mean: 198.22142028808594
+      median: 291.0
+      min: -900.0
+      stdev: 264.7749938964844
+      percentile: [-809.0, -58.0, 422.0, 482.0]
+      percentile_00_5: -809.0
+      percentile_10_0: -58.0
+      percentile_90_0: 422.0
+      percentile_99_5: 482.0
+  image_foreground_stats:
+    intensity:
+    - max: 457.0
+      mean: 222.40328979492188
+      median: 244.0
+      min: -166.0
+      stdev: 100.06813049316406
+      percentile: [-72.0, 63.0, 330.0, 395.0]
+      percentile_00_5: -72.0
+      percentile_10_0: 63.0
+      percentile_90_0: 330.0
+      percentile_99_5: 395.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 457.0
+      mean: 222.40328979492188
+      median: 244.0
+      min: -166.0
+      stdev: 100.06813049316406
+      percentile: [-72.0, 63.0, 330.0, 395.0]
+      percentile_00_5: -72.0
+      percentile_10_0: 63.0
+      percentile_90_0: 330.0
+      percentile_99_5: 395.0
+    label:
+    - image_intensity:
+      - max: 565.0
+        mean: 197.75509643554688
+        median: 294.0
+        min: -900.0
+        stdev: 266.93292236328125
+        percentile: [-809.0, -61.0, 422.0, 483.0]
+        percentile_00_5: -809.0
+        percentile_10_0: -61.0
+        percentile_90_0: 422.0
+        percentile_99_5: 483.0
+      foreground_percentage: 0.9810798764228821
+    - image_intensity:
+      - max: 457.0
+        mean: 222.40328979492188
+        median: 244.0
+        min: -166.0
+        stdev: 100.06813049316406
+        percentile: [-72.0, 63.0, 330.0, 395.0]
+        percentile_00_5: -72.0
+        percentile_10_0: 63.0
+        percentile_90_0: 330.0
+        percentile_99_5: 395.0
+      foreground_percentage: 0.01892012543976307
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0008.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0008-seg.nii.gz
+  image_stats:
+    shape:
+    - [163, 131, 108]
+    channels: 1
+    cropped_shape:
+    - [163, 131, 108]
+    spacing: [0.357421875, 0.357421875, 0.5]
+    sizemm: [58.259765625, 46.822265625, 54.0]
+    intensity:
+    - max: 765.0
+      mean: 292.1177978515625
+      median: 461.0
+      min: -1018.0
+      stdev: 319.3019104003906
+      percentile: [-851.0, -82.0, 575.0, 642.0]
+      percentile_00_5: -851.0
+      percentile_10_0: -82.0
+      percentile_90_0: 575.0
+      percentile_99_5: 642.0
+  image_foreground_stats:
+    intensity:
+    - max: 591.0
+      mean: 227.63235473632812
+      median: 248.0
+      min: -225.0
+      stdev: 150.4355010986328
+      percentile: [-119.0, 9.0, 411.0, 504.0]
+      percentile_00_5: -119.0
+      percentile_10_0: 9.0
+      percentile_90_0: 411.0
+      percentile_99_5: 504.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 591.0
+      mean: 227.63235473632812
+      median: 248.0
+      min: -225.0
+      stdev: 150.4355010986328
+      percentile: [-119.0, 9.0, 411.0, 504.0]
+      percentile_00_5: -119.0
+      percentile_10_0: 9.0
+      percentile_90_0: 411.0
+      percentile_99_5: 504.0
+    label:
+    - image_intensity:
+      - max: 765.0
+        mean: 293.3007507324219
+        median: 466.0
+        min: -1018.0
+        stdev: 321.4516906738281
+        percentile: [-852.0, -83.0, 575.0, 643.0]
+        percentile_00_5: -852.0
+        percentile_10_0: -83.0
+        percentile_90_0: 575.0
+        percentile_99_5: 643.0
+      foreground_percentage: 0.9819858074188232
+    - image_intensity:
+      - max: 591.0
+        mean: 227.63235473632812
+        median: 248.0
+        min: -225.0
+        stdev: 150.4355010986328
+        percentile: [-119.0, 9.0, 411.0, 504.0]
+        percentile_00_5: -119.0
+        percentile_10_0: 9.0
+        percentile_90_0: 411.0
+        percentile_99_5: 504.0
+      foreground_percentage: 0.0180142093449831
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0009.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0009-seg.nii.gz
+  image_stats:
+    shape:
+    - [159, 135, 101]
+    channels: 1
+    cropped_shape:
+    - [159, 135, 101]
+    spacing: [0.34765625, 0.34765625, 0.5]
+    sizemm: [55.27734375, 46.93359375, 50.5]
+    intensity:
+    - max: 903.0
+      mean: 325.6451721191406
+      median: 495.0
+      min: -1001.0
+      stdev: 293.4388427734375
+      percentile: [-708.0, -66.0, 607.0, 680.0]
+      percentile_00_5: -708.0
+      percentile_10_0: -66.0
+      percentile_90_0: 607.0
+      percentile_99_5: 680.0
+  image_foreground_stats:
+    intensity:
+    - max: 679.0
+      mean: 268.8766174316406
+      median: 304.0
+      min: -225.0
+      stdev: 168.0811004638672
+      percentile: [-112.99000549316406, 8.0, 464.0, 578.0]
+      percentile_00_5: -112.99000549316406
+      percentile_10_0: 8.0
+      percentile_90_0: 464.0
+      percentile_99_5: 578.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 679.0
+      mean: 268.8766174316406
+      median: 304.0
+      min: -225.0
+      stdev: 168.0811004638672
+      percentile: [-112.99000549316406, 8.0, 464.0, 578.0]
+      percentile_00_5: -112.99000549316406
+      percentile_10_0: 8.0
+      percentile_90_0: 464.0
+      percentile_99_5: 578.0
+    label:
+    - image_intensity:
+      - max: 903.0
+        mean: 327.00189208984375
+        median: 501.0
+        min: -1001.0
+        stdev: 295.65216064453125
+        percentile: [-709.0, -67.0, 608.0, 680.0]
+        percentile_00_5: -709.0
+        percentile_10_0: -67.0
+        percentile_90_0: 608.0
+        percentile_99_5: 680.0
+      foreground_percentage: 0.9766587615013123
+    - image_intensity:
+      - max: 679.0
+        mean: 268.8766174316406
+        median: 304.0
+        min: -225.0
+        stdev: 168.0811004638672
+        percentile: [-112.99000549316406, 8.0, 464.0, 578.0]
+        percentile_00_5: -112.99000549316406
+        percentile_10_0: 8.0
+        percentile_90_0: 464.0
+        percentile_99_5: 578.0
+      foreground_percentage: 0.023341244086623192
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0011.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0011-seg.nii.gz
+  image_stats:
+    shape:
+    - [158, 149, 102]
+    channels: 1
+    cropped_shape:
+    - [158, 149, 102]
+    spacing: [0.337890625, 0.337890625, 0.5]
+    sizemm: [53.38671875, 50.345703125, 51.0]
+    intensity:
+    - max: 548.0
+      mean: 216.09625244140625
+      median: 325.0
+      min: -977.0
+      stdev: 256.9398193359375
+      percentile: [-811.0, -45.0, 420.0, 479.0]
+      percentile_00_5: -811.0
+      percentile_10_0: -45.0
+      percentile_90_0: 420.0
+      percentile_99_5: 479.0
+  image_foreground_stats:
+    intensity:
+    - max: 422.0
+      mean: 185.9432830810547
+      median: 205.0
+      min: -155.0
+      stdev: 97.33763122558594
+      percentile: [-90.0, 40.0, 295.0, 358.0]
+      percentile_00_5: -90.0
+      percentile_10_0: 40.0
+      percentile_90_0: 295.0
+      percentile_99_5: 358.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 422.0
+      mean: 185.9432830810547
+      median: 205.0
+      min: -155.0
+      stdev: 97.33763122558594
+      percentile: [-90.0, 40.0, 295.0, 358.0]
+      percentile_00_5: -90.0
+      percentile_10_0: 40.0
+      percentile_90_0: 295.0
+      percentile_99_5: 358.0
+    label:
+    - image_intensity:
+      - max: 548.0
+        mean: 216.55247497558594
+        median: 327.0
+        min: -977.0
+        stdev: 258.572265625
+        percentile: [-811.0, -46.0, 420.0, 480.0]
+        percentile_00_5: -811.0
+        percentile_10_0: -46.0
+        percentile_90_0: 420.0
+        percentile_99_5: 480.0
+      foreground_percentage: 0.9850955009460449
+    - image_intensity:
+      - max: 422.0
+        mean: 185.9432830810547
+        median: 205.0
+        min: -155.0
+        stdev: 97.33763122558594
+        percentile: [-90.0, 40.0, 295.0, 358.0]
+        percentile_00_5: -90.0
+        percentile_10_0: 40.0
+        percentile_90_0: 295.0
+        percentile_99_5: 358.0
+      foreground_percentage: 0.014904526062309742
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0012.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0012-seg.nii.gz
+  image_stats:
+    shape:
+    - [192, 154, 118]
+    channels: 1
+    cropped_shape:
+    - [192, 154, 118]
+    spacing: [0.318359375, 0.318359375, 0.5]
+    sizemm: [61.125, 49.02734375, 59.0]
+    intensity:
+    - max: 522.0
+      mean: 227.46044921875
+      median: 323.0
+      min: -914.0
+      stdev: 202.38546752929688
+      percentile: [-771.0, 5.0, 386.0, 435.0]
+      percentile_00_5: -771.0
+      percentile_10_0: 5.0
+      percentile_90_0: 386.0
+      percentile_99_5: 435.0
+  image_foreground_stats:
+    intensity:
+    - max: 434.0
+      mean: 214.22067260742188
+      median: 241.0
+      min: -133.0
+      stdev: 99.58975219726562
+      percentile: [-58.0, 58.0, 321.0, 379.0]
+      percentile_00_5: -58.0
+      percentile_10_0: 58.0
+      percentile_90_0: 321.0
+      percentile_99_5: 379.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 434.0
+      mean: 214.22067260742188
+      median: 241.0
+      min: -133.0
+      stdev: 99.58975219726562
+      percentile: [-58.0, 58.0, 321.0, 379.0]
+      percentile_00_5: -58.0
+      percentile_10_0: 58.0
+      percentile_90_0: 321.0
+      percentile_99_5: 379.0
+    label:
+    - image_intensity:
+      - max: 522.0
+        mean: 227.78448486328125
+        median: 325.0
+        min: -914.0
+        stdev: 204.24282836914062
+        percentile: [-772.0, 3.0, 387.0, 436.0]
+        percentile_00_5: -772.0
+        percentile_10_0: 3.0
+        percentile_90_0: 387.0
+        percentile_99_5: 436.0
+      foreground_percentage: 0.9761125445365906
+    - image_intensity:
+      - max: 434.0
+        mean: 214.22067260742188
+        median: 241.0
+        min: -133.0
+        stdev: 99.58975219726562
+        percentile: [-58.0, 58.0, 321.0, 379.0]
+        percentile_00_5: -58.0
+        percentile_10_0: 58.0
+        percentile_90_0: 321.0
+        percentile_99_5: 379.0
+      foreground_percentage: 0.023887483403086662
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0014.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0014-seg.nii.gz
+  image_stats:
+    shape:
+    - [148, 136, 108]
+    channels: 1
+    cropped_shape:
+    - [148, 136, 108]
+    spacing: [0.3671875, 0.3671875, 0.5]
+    sizemm: [54.34375, 49.9375, 54.0]
+    intensity:
+    - max: 691.0
+      mean: 182.3041534423828
+      median: 300.0
+      min: -981.0
+      stdev: 294.87890625
+      percentile: [-851.0, -94.0, 447.0, 504.0]
+      percentile_00_5: -851.0
+      percentile_10_0: -94.0
+      percentile_90_0: 447.0
+      percentile_99_5: 504.0
+  image_foreground_stats:
+    intensity:
+    - max: 524.0
+      mean: 227.0697784423828
+      median: 262.0
+      min: -182.0
+      stdev: 124.90342712402344
+      percentile: [-98.0, 33.0, 362.0, 440.0]
+      percentile_00_5: -98.0
+      percentile_10_0: 33.0
+      percentile_90_0: 362.0
+      percentile_99_5: 440.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 524.0
+      mean: 227.0697784423828
+      median: 262.0
+      min: -182.0
+      stdev: 124.90342712402344
+      percentile: [-98.0, 33.0, 362.0, 440.0]
+      percentile_00_5: -98.0
+      percentile_10_0: 33.0
+      percentile_90_0: 362.0
+      percentile_99_5: 440.0
+    label:
+    - image_intensity:
+      - max: 691.0
+        mean: 181.4730224609375
+        median: 307.0
+        min: -981.0
+        stdev: 297.0528564453125
+        percentile: [-852.0, -95.0, 448.0, 504.0]
+        percentile_00_5: -852.0
+        percentile_10_0: -95.0
+        percentile_90_0: 448.0
+        percentile_99_5: 504.0
+      foreground_percentage: 0.9817721843719482
+    - image_intensity:
+      - max: 524.0
+        mean: 227.0697784423828
+        median: 262.0
+        min: -182.0
+        stdev: 124.90342712402344
+        percentile: [-98.0, 33.0, 362.0, 440.0]
+        percentile_00_5: -98.0
+        percentile_10_0: 33.0
+        percentile_90_0: 362.0
+        percentile_99_5: 440.0
+      foreground_percentage: 0.01822778582572937
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0015.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0015-seg.nii.gz
+  image_stats:
+    shape:
+    - [177, 134, 105]
+    channels: 1
+    cropped_shape:
+    - [177, 134, 105]
+    spacing: [0.318359375, 0.318359375, 0.5]
+    sizemm: [56.349609375, 42.66015625, 52.5]
+    intensity:
+    - max: 940.0
+      mean: 340.2355651855469
+      median: 575.0
+      min: -1024.0
+      stdev: 389.4356994628906
+      percentile: [-801.0, -67.0, 687.0, 745.0]
+      percentile_00_5: -801.0
+      percentile_10_0: -67.0
+      percentile_90_0: 687.0
+      percentile_99_5: 745.0
+  image_foreground_stats:
+    intensity:
+    - max: 761.0
+      mean: 391.2831726074219
+      median: 434.0
+      min: -87.0
+      stdev: 180.42254638671875
+      percentile: [-13.235000610351562, 112.0, 597.0, 698.0]
+      percentile_00_5: -13.235000610351562
+      percentile_10_0: 112.0
+      percentile_90_0: 597.0
+      percentile_99_5: 698.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 761.0
+      mean: 391.2831726074219
+      median: 434.0
+      min: -87.0
+      stdev: 180.42254638671875
+      percentile: [-13.235000610351562, 112.0, 597.0, 698.0]
+      percentile_00_5: -13.235000610351562
+      percentile_10_0: 112.0
+      percentile_90_0: 597.0
+      percentile_99_5: 698.0
+    label:
+    - image_intensity:
+      - max: 940.0
+        mean: 339.3226623535156
+        median: 582.0
+        min: -1024.0
+        stdev: 392.1004638671875
+        percentile: [-801.0, -70.0, 688.0, 745.0]
+        percentile_00_5: -801.0
+        percentile_10_0: -70.0
+        percentile_90_0: 688.0
+        percentile_99_5: 745.0
+      foreground_percentage: 0.9824308753013611
+    - image_intensity:
+      - max: 761.0
+        mean: 391.2831726074219
+        median: 434.0
+        min: -87.0
+        stdev: 180.42254638671875
+        percentile: [-13.235000610351562, 112.0, 597.0, 698.0]
+        percentile_00_5: -13.235000610351562
+        percentile_10_0: 112.0
+        percentile_90_0: 597.0
+        percentile_99_5: 698.0
+      foreground_percentage: 0.01756913587450981
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0016.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0016-seg.nii.gz
+  image_stats:
+    shape:
+    - [152, 122, 89]
+    channels: 1
+    cropped_shape:
+    - [152, 122, 89]
+    spacing: [0.4375, 0.4375, 0.625]
+    sizemm: [66.5, 53.375, 55.625]
+    intensity:
+    - max: 787.0
+      mean: 310.1137390136719
+      median: 409.0
+      min: -932.0
+      stdev: 267.93035888671875
+      percentile: [-713.0, -21.0, 571.0, 640.0]
+      percentile_00_5: -713.0
+      percentile_10_0: -21.0
+      percentile_90_0: 571.0
+      percentile_99_5: 640.0
+  image_foreground_stats:
+    intensity:
+    - max: 658.0
+      mean: 348.8946533203125
+      median: 390.0
+      min: -112.0
+      stdev: 151.22540283203125
+      percentile: [-39.0, 110.0, 514.0, 596.0]
+      percentile_00_5: -39.0
+      percentile_10_0: 110.0
+      percentile_90_0: 514.0
+      percentile_99_5: 596.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 658.0
+      mean: 348.8946533203125
+      median: 390.0
+      min: -112.0
+      stdev: 151.22540283203125
+      percentile: [-39.0, 110.0, 514.0, 596.0]
+      percentile_00_5: -39.0
+      percentile_10_0: 110.0
+      percentile_90_0: 514.0
+      percentile_99_5: 596.0
+    label:
+    - image_intensity:
+      - max: 787.0
+        mean: 309.4433898925781
+        median: 410.0
+        min: -932.0
+        stdev: 269.4546813964844
+        percentile: [-714.0, -22.0, 572.0, 641.0]
+        percentile_00_5: -714.0
+        percentile_10_0: -22.0
+        percentile_90_0: 572.0
+        percentile_99_5: 641.0
+      foreground_percentage: 0.9830079078674316
+    - image_intensity:
+      - max: 658.0
+        mean: 348.8946533203125
+        median: 390.0
+        min: -112.0
+        stdev: 151.22540283203125
+        percentile: [-39.0, 110.0, 514.0, 596.0]
+        percentile_00_5: -39.0
+        percentile_10_0: 110.0
+        percentile_90_0: 514.0
+        percentile_99_5: 596.0
+      foreground_percentage: 0.016992079094052315
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0018.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0018-seg.nii.gz
+  image_stats:
+    shape:
+    - [158, 134, 101]
+    channels: 1
+    cropped_shape:
+    - [158, 134, 101]
+    spacing: [0.375, 0.375, 0.5]
+    sizemm: [59.25, 50.25, 50.5]
+    intensity:
+    - max: 781.0
+      mean: 250.98463439941406
+      median: 366.0
+      min: -982.0
+      stdev: 262.8716125488281
+      percentile: [-858.0, -33.0, 484.0, 546.0]
+      percentile_00_5: -858.0
+      percentile_10_0: -33.0
+      percentile_90_0: 484.0
+      percentile_99_5: 546.0
+  image_foreground_stats:
+    intensity:
+    - max: 569.0
+      mean: 254.21815490722656
+      median: 285.0
+      min: -188.0
+      stdev: 136.31642150878906
+      percentile: [-94.0, 44.0, 408.0, 489.0]
+      percentile_00_5: -94.0
+      percentile_10_0: 44.0
+      percentile_90_0: 408.0
+      percentile_99_5: 489.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 569.0
+      mean: 254.21815490722656
+      median: 285.0
+      min: -188.0
+      stdev: 136.31642150878906
+      percentile: [-94.0, 44.0, 408.0, 489.0]
+      percentile_00_5: -94.0
+      percentile_10_0: 44.0
+      percentile_90_0: 408.0
+      percentile_99_5: 489.0
+    label:
+    - image_intensity:
+      - max: 781.0
+        mean: 250.92507934570312
+        median: 371.0
+        min: -982.0
+        stdev: 264.6347961425781
+        percentile: [-859.0, -35.0, 485.0, 546.0]
+        percentile_00_5: -859.0
+        percentile_10_0: -35.0
+        percentile_90_0: 485.0
+        percentile_99_5: 546.0
+      foreground_percentage: 0.9819185137748718
+    - image_intensity:
+      - max: 569.0
+        mean: 254.21815490722656
+        median: 285.0
+        min: -188.0
+        stdev: 136.31642150878906
+        percentile: [-94.0, 44.0, 408.0, 489.0]
+        percentile_00_5: -94.0
+        percentile_10_0: 44.0
+        percentile_90_0: 408.0
+        percentile_99_5: 489.0
+      foreground_percentage: 0.018081512302160263
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0019.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0019-seg.nii.gz
+  image_stats:
+    shape:
+    - [151, 137, 110]
+    channels: 1
+    cropped_shape:
+    - [151, 137, 110]
+    spacing: [0.359375, 0.359375, 0.5]
+    sizemm: [54.265625, 49.234375, 55.0]
+    intensity:
+    - max: 1573.0
+      mean: 372.8293762207031
+      median: 545.0
+      min: -1024.0
+      stdev: 326.0054626464844
+      percentile: [-877.0, -46.0, 656.0, 736.0]
+      percentile_00_5: -877.0
+      percentile_10_0: -46.0
+      percentile_90_0: 656.0
+      percentile_99_5: 736.0
+  image_foreground_stats:
+    intensity:
+    - max: 718.0
+      mean: 305.3949279785156
+      median: 336.0
+      min: -208.0
+      stdev: 176.49020385742188
+      percentile: [-127.35501098632812, 42.0, 516.0, 627.0]
+      percentile_00_5: -127.35501098632812
+      percentile_10_0: 42.0
+      percentile_90_0: 516.0
+      percentile_99_5: 627.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 718.0
+      mean: 305.3949279785156
+      median: 336.0
+      min: -208.0
+      stdev: 176.49020385742188
+      percentile: [-127.35501098632812, 42.0, 516.0, 627.0]
+      percentile_00_5: -127.35501098632812
+      percentile_10_0: 42.0
+      percentile_90_0: 516.0
+      percentile_99_5: 627.0
+    label:
+    - image_intensity:
+      - max: 1573.0
+        mean: 374.1075744628906
+        median: 548.0
+        min: -1024.0
+        stdev: 328.0484619140625
+        percentile: [-878.0, -48.0, 657.0, 736.0]
+        percentile_00_5: -878.0
+        percentile_10_0: -48.0
+        percentile_90_0: 657.0
+        percentile_99_5: 736.0
+      foreground_percentage: 0.9813980460166931
+    - image_intensity:
+      - max: 718.0
+        mean: 305.3949279785156
+        median: 336.0
+        min: -208.0
+        stdev: 176.49020385742188
+        percentile: [-127.35501098632812, 42.0, 516.0, 627.0]
+        percentile_00_5: -127.35501098632812
+        percentile_10_0: 42.0
+        percentile_90_0: 516.0
+        percentile_99_5: 627.0
+      foreground_percentage: 0.018601933494210243
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0021.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0021-seg.nii.gz
+  image_stats:
+    shape:
+    - [174, 146, 110]
+    channels: 1
+    cropped_shape:
+    - [174, 146, 110]
+    spacing: [0.37109375, 0.37109375, 0.5]
+    sizemm: [64.5703125, 54.1796875, 55.0]
+    intensity:
+    - max: 664.0
+      mean: 268.38421630859375
+      median: 351.0
+      min: -1020.0
+      stdev: 230.77169799804688
+      percentile: [-782.0, 19.0, 485.0, 555.0]
+      percentile_00_5: -782.0
+      percentile_10_0: 19.0
+      percentile_90_0: 485.0
+      percentile_99_5: 555.0
+  image_foreground_stats:
+    intensity:
+    - max: 519.0
+      mean: 248.747314453125
+      median: 274.0
+      min: -130.0
+      stdev: 128.50938415527344
+      percentile: [-74.0, 48.0, 392.0, 465.21875]
+      percentile_00_5: -74.0
+      percentile_10_0: 48.0
+      percentile_90_0: 392.0
+      percentile_99_5: 465.21875
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 519.0
+      mean: 248.747314453125
+      median: 274.0
+      min: -130.0
+      stdev: 128.50938415527344
+      percentile: [-74.0, 48.0, 392.0, 465.21875]
+      percentile_00_5: -74.0
+      percentile_10_0: 48.0
+      percentile_90_0: 392.0
+      percentile_99_5: 465.21875
+    label:
+    - image_intensity:
+      - max: 664.0
+        mean: 268.7053527832031
+        median: 354.0
+        min: -1020.0
+        stdev: 232.05584716796875
+        percentile: [-782.0, 18.0, 485.0, 555.0]
+        percentile_00_5: -782.0
+        percentile_10_0: 18.0
+        percentile_90_0: 485.0
+        percentile_99_5: 555.0
+      foreground_percentage: 0.9839119911193848
+    - image_intensity:
+      - max: 519.0
+        mean: 248.747314453125
+        median: 274.0
+        min: -130.0
+        stdev: 128.50938415527344
+        percentile: [-74.0, 48.0, 392.0, 465.21875]
+        percentile_00_5: -74.0
+        percentile_10_0: 48.0
+        percentile_90_0: 392.0
+        percentile_99_5: 465.21875
+      foreground_percentage: 0.01608801819384098
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0022.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0022-seg.nii.gz
+  image_stats:
+    shape:
+    - [158, 139, 103]
+    channels: 1
+    cropped_shape:
+    - [158, 139, 103]
+    spacing: [0.3671875, 0.3671875, 0.5]
+    sizemm: [58.015625, 51.0390625, 51.5]
+    intensity:
+    - max: 545.0
+      mean: 200.75111389160156
+      median: 257.0
+      min: -968.0
+      stdev: 182.49307250976562
+      percentile: [-379.0, -67.0, 390.0, 446.0]
+      percentile_00_5: -379.0
+      percentile_10_0: -67.0
+      percentile_90_0: 390.0
+      percentile_99_5: 446.0
+  image_foreground_stats:
+    intensity:
+    - max: 469.0
+      mean: 199.82627868652344
+      median: 233.0
+      min: -169.0
+      stdev: 121.88650512695312
+      percentile: [-105.0, -3.0, 330.0, 385.0]
+      percentile_00_5: -105.0
+      percentile_10_0: -3.0
+      percentile_90_0: 330.0
+      percentile_99_5: 385.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 469.0
+      mean: 199.82627868652344
+      median: 233.0
+      min: -169.0
+      stdev: 121.88650512695312
+      percentile: [-105.0, -3.0, 330.0, 385.0]
+      percentile_00_5: -105.0
+      percentile_10_0: -3.0
+      percentile_90_0: 330.0
+      percentile_99_5: 385.0
+    label:
+    - image_intensity:
+      - max: 545.0
+        mean: 200.76705932617188
+        median: 257.0
+        min: -968.0
+        stdev: 183.36253356933594
+        percentile: [-394.0, -68.0, 391.0, 446.0]
+        percentile_00_5: -394.0
+        percentile_10_0: -68.0
+        percentile_90_0: 391.0
+        percentile_99_5: 446.0
+      foreground_percentage: 0.9830479621887207
+    - image_intensity:
+      - max: 469.0
+        mean: 199.82627868652344
+        median: 233.0
+        min: -169.0
+        stdev: 121.88650512695312
+        percentile: [-105.0, -3.0, 330.0, 385.0]
+        percentile_00_5: -105.0
+        percentile_10_0: -3.0
+        percentile_90_0: 330.0
+        percentile_99_5: 385.0
+      foreground_percentage: 0.01695205271244049
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0023.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0023-seg.nii.gz
+  image_stats:
+    shape:
+    - [173, 155, 97]
+    channels: 1
+    cropped_shape:
+    - [173, 155, 97]
+    spacing: [0.318359375, 0.318359375, 0.5]
+    sizemm: [55.076171875, 49.345703125, 48.5]
+    intensity:
+    - max: 1014.0
+      mean: 430.4367370605469
+      median: 678.0
+      min: -1013.0
+      stdev: 413.083251953125
+      percentile: [-812.0, -69.0, 818.0, 893.0]
+      percentile_00_5: -812.0
+      percentile_10_0: -69.0
+      percentile_90_0: 818.0
+      percentile_99_5: 893.0
+  image_foreground_stats:
+    intensity:
+    - max: 907.0
+      mean: 382.8920593261719
+      median: 425.0
+      min: -220.0
+      stdev: 210.44949340820312
+      percentile: [-110.0, 59.0, 625.0, 806.0]
+      percentile_00_5: -110.0
+      percentile_10_0: 59.0
+      percentile_90_0: 625.0
+      percentile_99_5: 806.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 907.0
+      mean: 382.8920593261719
+      median: 425.0
+      min: -220.0
+      stdev: 210.44949340820312
+      percentile: [-110.0, 59.0, 625.0, 806.0]
+      percentile_00_5: -110.0
+      percentile_10_0: 59.0
+      percentile_90_0: 625.0
+      percentile_99_5: 806.0
+    label:
+    - image_intensity:
+      - max: 1014.0
+        mean: 431.1148681640625
+        median: 685.0
+        min: -1013.0
+        stdev: 415.2196350097656
+        percentile: [-813.0, -70.0, 818.0, 893.0]
+        percentile_00_5: -813.0
+        percentile_10_0: -70.0
+        percentile_90_0: 818.0
+        percentile_99_5: 893.0
+      foreground_percentage: 0.9859364628791809
+    - image_intensity:
+      - max: 907.0
+        mean: 382.8920593261719
+        median: 425.0
+        min: -220.0
+        stdev: 210.44949340820312
+        percentile: [-110.0, 59.0, 625.0, 806.0]
+        percentile_00_5: -110.0
+        percentile_10_0: 59.0
+        percentile_90_0: 625.0
+        percentile_99_5: 806.0
+      foreground_percentage: 0.014063524082303047
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0024.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0024-seg.nii.gz
+  image_stats:
+    shape:
+    - [159, 132, 103]
+    channels: 1
+    cropped_shape:
+    - [159, 132, 103]
+    spacing: [0.3671875, 0.3671875, 0.5]
+    sizemm: [58.3828125, 48.46875, 51.5]
+    intensity:
+    - max: 1263.0
+      mean: 289.441650390625
+      median: 467.0
+      min: -1024.0
+      stdev: 336.7634582519531
+      percentile: [-830.0, -78.0, 589.0, 658.0]
+      percentile_00_5: -830.0
+      percentile_10_0: -78.0
+      percentile_90_0: 589.0
+      percentile_99_5: 658.0
+  image_foreground_stats:
+    intensity:
+    - max: 687.0
+      mean: 323.9801330566406
+      median: 368.0
+      min: -144.0
+      stdev: 157.75839233398438
+      percentile: [-65.0, 74.0, 496.0, 589.11328125]
+      percentile_00_5: -65.0
+      percentile_10_0: 74.0
+      percentile_90_0: 496.0
+      percentile_99_5: 589.11328125
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 687.0
+      mean: 323.9801330566406
+      median: 368.0
+      min: -144.0
+      stdev: 157.75839233398438
+      percentile: [-65.0, 74.0, 496.0, 589.11328125]
+      percentile_00_5: -65.0
+      percentile_10_0: 74.0
+      percentile_90_0: 496.0
+      percentile_99_5: 589.11328125
+    label:
+    - image_intensity:
+      - max: 1263.0
+        mean: 288.840576171875
+        median: 472.0
+        min: -1024.0
+        stdev: 339.0119323730469
+        percentile: [-830.0, -80.0, 590.0, 658.0]
+        percentile_00_5: -830.0
+        percentile_10_0: -80.0
+        percentile_90_0: 590.0
+        percentile_99_5: 658.0
+      foreground_percentage: 0.9828945398330688
+    - image_intensity:
+      - max: 687.0
+        mean: 323.9801330566406
+        median: 368.0
+        min: -144.0
+        stdev: 157.75839233398438
+        percentile: [-65.0, 74.0, 496.0, 589.11328125]
+        percentile_00_5: -65.0
+        percentile_10_0: 74.0
+        percentile_90_0: 496.0
+        percentile_99_5: 589.11328125
+      foreground_percentage: 0.017105475068092346
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0025.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0025-seg.nii.gz
+  image_stats:
+    shape:
+    - [160, 158, 94]
+    channels: 1
+    cropped_shape:
+    - [160, 158, 94]
+    spacing: [0.359375, 0.359375, 0.5]
+    sizemm: [57.5, 56.78125, 47.0]
+    intensity:
+    - max: 1079.0
+      mean: 263.8755798339844
+      median: 340.0
+      min: -1015.0
+      stdev: 283.86798095703125
+      percentile: [-774.0, -32.0, 536.0, 621.0]
+      percentile_00_5: -774.0
+      percentile_10_0: -32.0
+      percentile_90_0: 536.0
+      percentile_99_5: 621.0
+  image_foreground_stats:
+    intensity:
+    - max: 683.0
+      mean: 318.7288513183594
+      median: 355.0
+      min: -314.0
+      stdev: 144.22637939453125
+      percentile: [-101.0, 106.0, 475.0, 576.0]
+      percentile_00_5: -101.0
+      percentile_10_0: 106.0
+      percentile_90_0: 475.0
+      percentile_99_5: 576.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 683.0
+      mean: 318.7288513183594
+      median: 355.0
+      min: -314.0
+      stdev: 144.22637939453125
+      percentile: [-101.0, 106.0, 475.0, 576.0]
+      percentile_00_5: -101.0
+      percentile_10_0: 106.0
+      percentile_90_0: 475.0
+      percentile_99_5: 576.0
+    label:
+    - image_intensity:
+      - max: 1079.0
+        mean: 262.45404052734375
+        median: 337.0
+        min: -1015.0
+        stdev: 286.4442138671875
+        percentile: [-775.0, -35.0, 537.0, 622.0]
+        percentile_00_5: -775.0
+        percentile_10_0: -35.0
+        percentile_90_0: 537.0
+        percentile_99_5: 622.0
+      foreground_percentage: 0.9747386574745178
+    - image_intensity:
+      - max: 683.0
+        mean: 318.7288513183594
+        median: 355.0
+        min: -314.0
+        stdev: 144.22637939453125
+        percentile: [-101.0, 106.0, 475.0, 576.0]
+        percentile_00_5: -101.0
+        percentile_10_0: 106.0
+        percentile_90_0: 475.0
+        percentile_99_5: 576.0
+      foreground_percentage: 0.025261327624320984
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/images/0026.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/labeled/labels/0026-seg.nii.gz
+  image_stats:
+    shape:
+    - [174, 150, 104]
+    channels: 1
+    cropped_shape:
+    - [174, 150, 104]
+    spacing: [0.318359375, 0.318359375, 0.5]
+    sizemm: [55.39453125, 47.75390625, 52.0]
+    intensity:
+    - max: 801.0
+      mean: 316.0599060058594
+      median: 483.0
+      min: -1023.0
+      stdev: 323.15704345703125
+      percentile: [-778.0, -83.0, 599.0, 666.0]
+      percentile_00_5: -778.0
+      percentile_10_0: -83.0
+      percentile_90_0: 599.0
+      percentile_99_5: 666.0
+  image_foreground_stats:
+    intensity:
+    - max: 684.0
+      mean: 298.69952392578125
+      median: 335.0
+      min: -179.0
+      stdev: 162.83692932128906
+      percentile: [-107.0, 48.0, 486.0, 580.0]
+      percentile_00_5: -107.0
+      percentile_10_0: 48.0
+      percentile_90_0: 486.0
+      percentile_99_5: 580.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 684.0
+      mean: 298.69952392578125
+      median: 335.0
+      min: -179.0
+      stdev: 162.83692932128906
+      percentile: [-107.0, 48.0, 486.0, 580.0]
+      percentile_00_5: -107.0
+      percentile_10_0: 48.0
+      percentile_90_0: 486.0
+      percentile_99_5: 580.0
+    label:
+    - image_intensity:
+      - max: 801.0
+        mean: 316.43438720703125
+        median: 488.0
+        min: -1023.0
+        stdev: 325.73681640625
+        percentile: [-779.0, -85.0, 600.0, 666.0]
+        percentile_00_5: -779.0
+        percentile_10_0: -85.0
+        percentile_90_0: 600.0
+        percentile_99_5: 666.0
+      foreground_percentage: 0.9788852334022522
+    - image_intensity:
+      - max: 684.0
+        mean: 298.69952392578125
+        median: 335.0
+        min: -179.0
+        stdev: 162.83692932128906
+        percentile: [-107.0, 48.0, 486.0, 580.0]
+        percentile_00_5: -107.0
+        percentile_10_0: 48.0
+        percentile_90_0: 486.0
+        percentile_99_5: 580.0
+      foreground_percentage: 0.02111479453742504
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/images/0010.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/labels/0010-seg.nii.gz
+  image_stats:
+    shape:
+    - [166, 161, 100]
+    channels: 1
+    cropped_shape:
+    - [166, 161, 100]
+    spacing: [0.357421875, 0.357421875, 0.5]
+    sizemm: [59.33203125, 57.544921875, 50.0]
+    intensity:
+    - max: 700.0
+      mean: 289.9037170410156
+      median: 407.0
+      min: -922.0
+      stdev: 226.92535400390625
+      percentile: [-645.0, 6.0, 503.0, 566.0]
+      percentile_00_5: -645.0
+      percentile_10_0: 6.0
+      percentile_90_0: 503.0
+      percentile_99_5: 566.0
+  image_foreground_stats:
+    intensity:
+    - max: 575.0
+      mean: 252.91749572753906
+      median: 278.0
+      min: -173.0
+      stdev: 129.7070770263672
+      percentile: [-63.0, 60.0, 404.0, 485.31640625]
+      percentile_00_5: -63.0
+      percentile_10_0: 60.0
+      percentile_90_0: 404.0
+      percentile_99_5: 485.31640625
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 575.0
+      mean: 252.91749572753906
+      median: 278.0
+      min: -173.0
+      stdev: 129.7070770263672
+      percentile: [-63.0, 60.0, 404.0, 485.31640625]
+      percentile_00_5: -63.0
+      percentile_10_0: 60.0
+      percentile_90_0: 404.0
+      percentile_99_5: 485.31640625
+    label:
+    - image_intensity:
+      - max: 700.0
+        mean: 290.63385009765625
+        median: 411.0
+        min: -922.0
+        stdev: 228.3681640625
+        percentile: [-647.0, 5.0, 503.0, 566.0]
+        percentile_00_5: -647.0
+        percentile_10_0: 5.0
+        percentile_90_0: 503.0
+        percentile_99_5: 566.0
+      foreground_percentage: 0.9806413054466248
+    - image_intensity:
+      - max: 575.0
+        mean: 252.91749572753906
+        median: 278.0
+        min: -173.0
+        stdev: 129.7070770263672
+        percentile: [-63.0, 60.0, 404.0, 485.31640625]
+        percentile_00_5: -63.0
+        percentile_10_0: 60.0
+        percentile_90_0: 404.0
+        percentile_99_5: 485.31640625
+      foreground_percentage: 0.0193586777895689
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/images/0013.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/labels/0013-seg.nii.gz
+  image_stats:
+    shape:
+    - [167, 147, 106]
+    channels: 1
+    cropped_shape:
+    - [167, 147, 106]
+    spacing: [0.359375, 0.359375, 0.5]
+    sizemm: [60.015625, 52.828125, 53.0]
+    intensity:
+    - max: 1492.0
+      mean: 458.7508850097656
+      median: 617.0
+      min: -1008.0
+      stdev: 317.1639404296875
+      percentile: [-581.0, -8.0, 772.0, 874.0]
+      percentile_00_5: -581.0
+      percentile_10_0: -8.0
+      percentile_90_0: 772.0
+      percentile_99_5: 874.0
+  image_foreground_stats:
+    intensity:
+    - max: 1199.0
+      mean: 287.36932373046875
+      median: 295.0
+      min: -281.0
+      stdev: 196.38502502441406
+      percentile: [-149.0, 24.0, 543.0, 725.0]
+      percentile_00_5: -149.0
+      percentile_10_0: 24.0
+      percentile_90_0: 543.0
+      percentile_99_5: 725.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 1199.0
+      mean: 287.36932373046875
+      median: 295.0
+      min: -281.0
+      stdev: 196.38502502441406
+      percentile: [-149.0, 24.0, 543.0, 725.0]
+      percentile_00_5: -149.0
+      percentile_10_0: 24.0
+      percentile_90_0: 543.0
+      percentile_99_5: 725.0
+    label:
+    - image_intensity:
+      - max: 1492.0
+        mean: 463.6160583496094
+        median: 625.0
+        min: -1008.0
+        stdev: 318.5848083496094
+        percentile: [-593.0, -10.0, 773.0, 875.0]
+        percentile_00_5: -593.0
+        percentile_10_0: -10.0
+        percentile_90_0: 773.0
+        percentile_99_5: 875.0
+      foreground_percentage: 0.9723959565162659
+    - image_intensity:
+      - max: 1199.0
+        mean: 287.36932373046875
+        median: 295.0
+        min: -281.0
+        stdev: 196.38502502441406
+        percentile: [-149.0, 24.0, 543.0, 725.0]
+        percentile_00_5: -149.0
+        percentile_10_0: 24.0
+        percentile_90_0: 543.0
+        percentile_99_5: 725.0
+      foreground_percentage: 0.027604013681411743
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/images/0017.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/labels/0017-seg.nii.gz
+  image_stats:
+    shape:
+    - [165, 149, 106]
+    channels: 1
+    cropped_shape:
+    - [165, 149, 106]
+    spacing: [0.341796875, 0.341796875, 0.5]
+    sizemm: [56.396484375, 50.927734375, 53.0]
+    intensity:
+    - max: 535.0
+      mean: 218.85597229003906
+      median: 327.0
+      min: -1019.0
+      stdev: 231.60757446289062
+      percentile: [-759.0, -25.0, 407.0, 455.0]
+      percentile_00_5: -759.0
+      percentile_10_0: -25.0
+      percentile_90_0: 407.0
+      percentile_99_5: 455.0
+  image_foreground_stats:
+    intensity:
+    - max: 430.0
+      mean: 199.1979522705078
+      median: 224.0
+      min: -137.0
+      stdev: 99.68708801269531
+      percentile: [-80.0, 49.0, 309.0, 370.0]
+      percentile_00_5: -80.0
+      percentile_10_0: 49.0
+      percentile_90_0: 309.0
+      percentile_99_5: 370.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 430.0
+      mean: 199.1979522705078
+      median: 224.0
+      min: -137.0
+      stdev: 99.68708801269531
+      percentile: [-80.0, 49.0, 309.0, 370.0]
+      percentile_00_5: -80.0
+      percentile_10_0: 49.0
+      percentile_90_0: 309.0
+      percentile_99_5: 370.0
+    label:
+    - image_intensity:
+      - max: 535.0
+        mean: 219.193359375
+        median: 330.0
+        min: -1019.0
+        stdev: 233.206787109375
+        percentile: [-759.0, -27.0, 408.0, 455.0]
+        percentile_00_5: -759.0
+        percentile_10_0: -27.0
+        percentile_90_0: 408.0
+        percentile_99_5: 455.0
+      foreground_percentage: 0.9831270575523376
+    - image_intensity:
+      - max: 430.0
+        mean: 199.1979522705078
+        median: 224.0
+        min: -137.0
+        stdev: 99.68708801269531
+        percentile: [-80.0, 49.0, 309.0, 370.0]
+        percentile_00_5: -80.0
+        percentile_10_0: 49.0
+        percentile_90_0: 309.0
+        percentile_99_5: 370.0
+      foreground_percentage: 0.016872920095920563
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/images/0020.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/labels/0020-seg.nii.gz
+  image_stats:
+    shape:
+    - [164, 153, 99]
+    channels: 1
+    cropped_shape:
+    - [164, 153, 99]
+    spacing: [0.322265625, 0.322265625, 0.5]
+    sizemm: [52.8515625, 49.306640625, 49.5]
+    intensity:
+    - max: 764.0
+      mean: 299.06390380859375
+      median: 408.0
+      min: -1024.0
+      stdev: 245.42767333984375
+      percentile: [-703.0, -65.0, 536.0, 611.0]
+      percentile_00_5: -703.0
+      percentile_10_0: -65.0
+      percentile_90_0: 536.0
+      percentile_99_5: 611.0
+  image_foreground_stats:
+    intensity:
+    - max: 615.0
+      mean: 214.28860473632812
+      median: 223.0
+      min: -258.0
+      stdev: 137.3685760498047
+      percentile: [-109.0, 31.0, 389.0, 498.0]
+      percentile_00_5: -109.0
+      percentile_10_0: 31.0
+      percentile_90_0: 389.0
+      percentile_99_5: 498.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 615.0
+      mean: 214.28860473632812
+      median: 223.0
+      min: -258.0
+      stdev: 137.3685760498047
+      percentile: [-109.0, 31.0, 389.0, 498.0]
+      percentile_00_5: -109.0
+      percentile_10_0: 31.0
+      percentile_90_0: 389.0
+      percentile_99_5: 498.0
+    label:
+    - image_intensity:
+      - max: 764.0
+        mean: 300.7525329589844
+        median: 413.0
+        min: -1024.0
+        stdev: 246.80494689941406
+        percentile: [-706.0, -67.0, 537.0, 612.0]
+        percentile_00_5: -706.0
+        percentile_10_0: -67.0
+        percentile_90_0: 537.0
+        percentile_99_5: 612.0
+      foreground_percentage: 0.9804702401161194
+    - image_intensity:
+      - max: 615.0
+        mean: 214.28860473632812
+        median: 223.0
+        min: -258.0
+        stdev: 137.3685760498047
+        percentile: [-109.0, 31.0, 389.0, 498.0]
+        percentile_00_5: -109.0
+        percentile_10_0: 31.0
+        percentile_90_0: 389.0
+        percentile_99_5: 498.0
+      foreground_percentage: 0.01952974684536457
+- image_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/images/0027.nii.gz
+  label_filepath: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct/train/val/labels/0027-seg.nii.gz
+  image_stats:
+    shape:
+    - [170, 147, 94]
+    channels: 1
+    cropped_shape:
+    - [170, 147, 94]
+    spacing: [0.330078125, 0.330078125, 0.5]
+    sizemm: [56.11328125, 48.521484375, 47.0]
+    intensity:
+    - max: 786.0
+      mean: 262.5544738769531
+      median: 348.0
+      min: -936.0
+      stdev: 256.73968505859375
+      percentile: [-812.0, -61.0, 537.0, 632.0]
+      percentile_00_5: -812.0
+      percentile_10_0: -61.0
+      percentile_90_0: 537.0
+      percentile_99_5: 632.0
+  image_foreground_stats:
+    intensity:
+    - max: 580.0
+      mean: 247.49075317382812
+      median: 274.0
+      min: -198.0
+      stdev: 125.79840087890625
+      percentile: [-99.0, 53.0, 385.0, 500.0]
+      percentile_00_5: -99.0
+      percentile_10_0: 53.0
+      percentile_90_0: 385.0
+      percentile_99_5: 500.0
+  label_stats:
+    labels: [0, 1]
+    image_intensity:
+    - max: 580.0
+      mean: 247.49075317382812
+      median: 274.0
+      min: -198.0
+      stdev: 125.79840087890625
+      percentile: [-99.0, 53.0, 385.0, 500.0]
+      percentile_00_5: -99.0
+      percentile_10_0: 53.0
+      percentile_90_0: 385.0
+      percentile_99_5: 500.0
+    label:
+    - image_intensity:
+      - max: 786.0
+        mean: 262.8856201171875
+        median: 352.0
+        min: -936.0
+        stdev: 258.86541748046875
+        percentile: [-814.0, -62.0, 538.0, 633.0]
+        percentile_00_5: -814.0
+        percentile_10_0: -62.0
+        percentile_90_0: 538.0
+        percentile_99_5: 633.0
+      foreground_percentage: 0.9784901142120361
+    - image_intensity:
+      - max: 580.0
+        mean: 247.49075317382812
+        median: 274.0
+        min: -198.0
+        stdev: 125.79840087890625
+        percentile: [-99.0, 53.0, 385.0, 500.0]
+        percentile_00_5: -99.0
+        percentile_10_0: 53.0
+        percentile_90_0: 385.0
+        percentile_99_5: 500.0
+      foreground_percentage: 0.02150988020002842

@@ -1,0 +1,12 @@
+# Final-Docker runtime pins plus packages imported by the SAM3 training code.
+-r requirements-final-runtime.txt
+transformers>=4.48.0
+matplotlib>=3.7.0
+pandas>=1.5.0
+scikit-image>=0.21.0
+scikit-learn>=1.3.0
+submitit>=1.4.0
+open-clip-torch>=2.20.0
+openai>=1.0.0
+psutil>=5.9.0
+torchmetrics>=1.0.0

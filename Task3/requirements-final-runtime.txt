@@ -1,0 +1,18 @@
+# Exact final-Docker Task-3 runtime packages. torch/torchvision come from environment.yml.
+Pillow==12.2.0
+numpy==1.26.4
+scipy==1.15.3
+PyYAML==6.0.3
+tqdm==4.67.3
+pycocotools==2.0.11
+huggingface-hub==1.14.0
+iopath==0.1.10
+decord==0.6.0
+einops==0.8.2
+timm==0.5.4
+ftfy==6.3.1
+regex==2026.4.4
+typing-extensions==4.15.0
+hydra-core==1.3.2
+omegaconf==2.3.0
+opencv-python-headless==4.10.0.84

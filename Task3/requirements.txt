@@ -1,0 +1,2 @@
+# Convenience entry point for the full Task-3 training environment.
+-r requirements-training.txt

@@ -1,0 +1,5 @@
+modality: CT
+datalist: /mnt/nas1/disk02/jiexu/Code/SSL-3D/STU-Net/AUTO3DSEG_MVAA_T1CT/01_supervised_baselines/segresnet/segresnet_5fold_fg_ratio_1to3_2crops/work_dir/datalist_5fold.json
+dataroot: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct
+num_fold: 5
+algos: segresnet

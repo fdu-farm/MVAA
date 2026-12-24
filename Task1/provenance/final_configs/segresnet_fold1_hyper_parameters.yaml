@@ -1,0 +1,92 @@
+_meta_: {}
+bundle_root: /mnt/nas1/disk02/jiexu/Code/SSL-3D/STU-Net/AUTO3DSEG_MVAA_T1CT/03_online_ssl_ablations/segresnet_5fold_fg_ratio_1to3_2crops_online_fixmatch_cutmix_906unlabeled/work_dir/segresnet_1
+ckpt_path: $@bundle_root + '/model'
+mlflow_tracking_uri: $@ckpt_path + '/mlruns/'
+mlflow_experiment_name: Auto3DSeg
+data_file_base_dir: /mnt/nas1/disk02/jiexu/DataSet/MVAA/reference_data/t1_ct
+data_list_file_path: /mnt/nas1/disk02/jiexu/Code/SSL-3D/STU-Net/AUTO3DSEG_MVAA_T1CT/03_online_ssl_ablations/segresnet_5fold_fg_ratio_1to3_2crops_online_fixmatch_cutmix_906unlabeled/work_dir/datalist_5fold.json
+modality: ct
+fold: 1
+input_channels: 1
+output_classes: 2
+class_names: null
+class_index: null
+debug: false
+ckpt_save: true
+cache_rate: null
+roi_size: [160, 128, 96]
+auto_scale_allowed: false
+auto_scale_batch: false
+auto_scale_roi: false
+auto_scale_filters: false
+quick: false
+channels_last: true
+validate_final_original_res: true
+calc_val_loss: false
+amp: true
+log_output_file: null
+cache_class_indices: null
+early_stopping_fraction: 0.001
+determ: false
+orientation_ras: true
+crop_foreground: true
+learning_rate: 0.0002
+batch_size: 1
+num_images_per_batch: 1
+num_epochs: 1250
+num_warmup_epochs: 3
+sigmoid: false
+resample: false
+resample_resolution: [0.357421875, 0.357421875, 0.5]
+crop_mode: ratio
+crop_ratios: [1.0, 3.0]
+max_samples_per_class: -1
+crop_add_background: true
+normalize_mode: range
+intensity_bounds: [-90.22111172146268, 496.41474971064815]
+num_epochs_per_validation: null
+num_epochs_per_saving: 1
+num_workers: 4
+num_steps_per_image: null
+num_crops_per_image: 2
+loss: {_target_: DiceCELoss, include_background: true, squared_pred: true, smooth_nr: 0,
+  smooth_dr: 1.0e-05, softmax: $not @sigmoid, sigmoid: $@sigmoid, to_onehot_y: $not
+    @sigmoid}
+online_fixmatch:
+  enabled: true
+  unlabeled_fold: -1
+  # Labeled branch: batch_size=1 with num_crops_per_image=2 -> 2 crops/step.
+  # Match it with 2 unlabeled volumes/step, preserving a 1:1 labeled:unlabeled ratio.
+  unlabeled_batch_size: 2
+  threshold: 0.95
+  unsup_weight: 0.5
+  warmup_epochs: 5
+  rampup_epochs: 20
+  localize_unlabeled: true
+  local_unlabeled_root: /home/jiexu/.tmp/fixmatch_unlabeled_cache
+  strong_cutmix_prob: 0.5
+  strong_cutmix_min_ratio: 0.25
+  strong_cutmix_max_ratio: 0.5
+optimizer: {_target_: torch.optim.AdamW, lr: '@learning_rate', weight_decay: 1.0e-05}
+network:
+  _target_: SegResNetDS
+  init_filters: 32
+  blocks_down: [1, 2, 2, 4, 4]
+  norm: INSTANCE_NVFUSER
+  in_channels: '@input_channels'
+  out_channels: '@output_classes'
+  dsdepth: 4
+finetune: {enabled: false, ckpt_name: $@bundle_root + '/model/model.pt'}
+validate: {enabled: false, ckpt_name: $@bundle_root + '/model/model.pt', output_path: $@bundle_root
+    + '/prediction_validation', save_mask: false, invert: true}
+infer: {enabled: false, ckpt_name: $@bundle_root + '/model/model.pt', output_path: $@bundle_root
+    + '/prediction_' + @infer#data_list_key, data_list_key: testing}
+anisotropic_scales: true
+spacing_median: [0.357421875, 0.357421875, 0.5]
+spacing_lower: [0.318359375, 0.318359375, 0.5]
+spacing_upper: [0.4969723451137543, 0.4969723451137543, 0.625]
+image_size_mm_median: [57.3984375, 50.25, 52.5]
+image_size_mm_90: [63.5203125, 55.220312500000006, 55.25]
+image_size: [177, 154, 110]
+num_fold: 5
+algos: segresnet
